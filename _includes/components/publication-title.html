@@ -1,0 +1,6 @@
+{%- assign pdf_url = include.publication.paperurl | default: "" | strip -%}
+{%- if pdf_url != empty -%}
+  <a href="{{ pdf_url | relative_url | escape }}">{{ include.publication.title | escape }}</a>
+{%- else -%}
+  {{ include.publication.title | escape }}
+{%- endif -%}

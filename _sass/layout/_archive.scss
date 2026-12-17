@@ -79,7 +79,7 @@
     box-shadow: 0 0 10px rgba(#000, 0.25);
   }
 
-  .archive__item-title {
+  .archive__item-title a {
     text-decoration: underline;
   }
 }
@@ -104,6 +104,25 @@
 
   .page__meta {
     margin: 0 0 4px;
+  }
+}
+
+.publications-list {
+  .list__item + .list__item {
+    margin-top: 1.25rem;
+  }
+
+  .archive__item-title {
+    margin: 0 0 0.25rem;
+  }
+
+  .archive__item > p {
+    margin: 0;
+    line-height: 1.4;
+
+    + p {
+      margin-top: 0.25rem;
+    }
   }
 }
 

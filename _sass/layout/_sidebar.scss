@@ -236,6 +236,7 @@
 
   @include breakpoint($large) {
     display: block;
+    padding-top: 0.75rem;
   }
 
   button {

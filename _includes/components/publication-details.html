@@ -1,0 +1,15 @@
+{% assign publication = include.publication %}
+{% assign publication_year = publication.publication_year %}
+{% if publication.authors %}
+  {{ publication.authors | markdownify }}
+{% endif %}
+{% if publication.venue %}
+  <p>
+    {% if publication.publication_status %}
+      {{ publication.publication_status }} at
+    {% elsif publication_year %}
+      Published in
+    {% endif %}
+    <i>{{ publication.venue }}</i>{% if publication_year %}, {{ publication_year }}{% endif %}{% if publication.acceptance_rate %} · <strong>Acceptance rate: {{ publication.acceptance_rate }}</strong>{% endif %}
+  </p>
+{% endif %}

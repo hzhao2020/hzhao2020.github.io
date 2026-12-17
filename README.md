@@ -11,7 +11,7 @@
 1. Edit site-wide configuration in `_config.yml` and double check that the `url` is the one that you just selected in the previous step and that `repository` reflects the correct path for your repository.
 1. Add your site content, upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
 1. Check status by going to the repository settings, under: Settings -> Pages -> Source: GitHub Actions
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+1. Edit [`_bibliography/papers.bib`](_bibliography/papers.bib) to update publications. The Jekyll build reads standard BibTeX entries to generate the publications page, CV entries, and BibTeX downloads. Optional fields include `pdf` for a PDF URL, `acceptance_rate` for the website, and `note = {Accepted}` for an accepted paper. The optional `slug` preserves a custom publication URL. Otherwise the URL is based on the entry's citation key.
 
 See more info at https://academicpages.github.io/
 

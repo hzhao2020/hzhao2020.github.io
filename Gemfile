@@ -12,3 +12,4 @@ end
 
 gem 'kramdown', '>= 2.5'
 gem 'kramdown-parser-gfm'
+gem 'bibtex-ruby', '~> 6.2'

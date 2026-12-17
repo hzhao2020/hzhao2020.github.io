@@ -1,8 +1,3 @@
-<!-- Render the citation if supplied -->
-{% if include.citation %}
-Recommended citation: {{ include.citation }}<br />
-{% endif %}
-<!-- Create the variable so it exists in the event there is no citation -->
 {% assign block = "" %}
 {% if include.paperurl %}
 {% capture block %}{{ block }}<a href="{{ include.paperurl }}">Download Paper</a> | {% endcapture %}
@@ -11,7 +6,7 @@ Recommended citation: {{ include.citation }}<br />
 {% capture block %}{{ block }}<a href="{{ include.slidesurl }}">Download Slides</a> | {% endcapture %}
 {% endif %}
 {% if include.bibtexurl %}
-{% capture block %}{{ block }}<a href="{{ include.bibtexurl }}">Download BibTeX</a> | {% endcapture %}
+{% capture block %}{{ block }}<a href="{{ include.bibtexurl | relative_url }}">Download BibTeX</a> | {% endcapture %}
 {% endif %}
 <!-- If we have a block, display it after removing the pipe -->
 {% if block.size > 0 %}
