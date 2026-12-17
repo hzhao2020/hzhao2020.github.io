@@ -1,6 +1,5 @@
-{% for post in site.pages %}
-  {% assign url_suffix = post.url | slice: -8, 8 %}
-  {% unless url_suffix == '.css.map' %}
+{% for post in site.html_pages %}
+  {% if post.title and post.sitemap != false %}
     {% include archive-single.html %}
-  {% endunless %}
+  {% endif %}
 {% endfor %}
